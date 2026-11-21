@@ -1,4 +1,4 @@
-package org.example.patterns.solidprinciples.InterfaceSegmentaion;
+package org.example.patterns.interview.solidprinciples.InterfaceSegmentaion;
 
 public interface WaiterTasks {
     void serveFoodAndDrinks();

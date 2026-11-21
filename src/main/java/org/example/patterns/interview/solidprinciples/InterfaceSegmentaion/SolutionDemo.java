@@ -1,4 +1,4 @@
-package org.example.patterns.solidprinciples.InterfaceSegmentaion;
+package org.example.patterns.interview.solidprinciples.InterfaceSegmentaion;
 
 // GOOD: This class follows ISP
  // Now classes only implement what they actually need - Clean implementations

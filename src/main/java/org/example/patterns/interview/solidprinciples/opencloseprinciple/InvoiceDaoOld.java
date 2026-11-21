@@ -1,7 +1,8 @@
-package org.example.patterns.solidprinciples.opencloseprinciple;
+package org.example.patterns.interview.solidprinciples.opencloseprinciple;
 
-import org.example.patterns.solidprinciples.singleResponsiblity.Invoice;
-import org.example.patterns.solidprinciples.singleResponsiblity.Marker;
+
+import org.example.patterns.interview.solidprinciples.singleResponsiblity.Invoice;
+import org.example.patterns.interview.solidprinciples.singleResponsiblity.Marker;
 
 public class InvoiceDaoOld {
 

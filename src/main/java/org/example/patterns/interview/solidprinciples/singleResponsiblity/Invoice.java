@@ -1,14 +1,14 @@
-package org.example.patterns.solidprinciples.singleResponsiblity;
+package org.example.patterns.interview.solidprinciples.singleResponsiblity;
 
 
 // BAD: This class violates SRP by having multiple responsibilities
      public  class Invoice {
-        private org.example.patterns.solidprinciples.singleResponsiblity.Marker marker;
+        private Marker marker;
         private int quantity;
         private int total;
 
 
-        public Invoice(org.example.patterns.solidprinciples.singleResponsiblity.Marker marker, int quantity) {
+        public Invoice(Marker marker, int quantity) {
             this.marker = marker;
             this.quantity = quantity;
         }
@@ -32,7 +32,7 @@ package org.example.patterns.solidprinciples.singleResponsiblity;
      // Usage example
      class Demo {
  public static void main(String[] args) {
-             Invoice invoice = new Invoice(new org.example.patterns.solidprinciples.singleResponsiblity.Marker("name", "color", 10,
+             Invoice invoice = new Invoice(new Marker("name", "color", 10,
                     2020), 10);
              invoice.calculateTotal();
              invoice.saveToDB();

@@ -1,4 +1,4 @@
-package org.example.patterns.solidprinciples.dependencyInversionPrinciple;
+package org.example.patterns.interview.solidprinciples.dependencyInversionPrinciple;
 
 // Low-level module - concrete implementation
  public class WiredKeyboard implements Keyboard {

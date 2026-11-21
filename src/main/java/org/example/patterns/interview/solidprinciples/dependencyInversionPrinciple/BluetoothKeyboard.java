@@ -1,7 +1,7 @@
-package org.example.patterns.solidprinciples.dependencyInversionPrinciple;
+package org.example.patterns.interview.solidprinciples.dependencyInversionPrinciple;
 
 // Low-level module - concrete implementation
- public class BluetoothKeyboard implements org.example.patterns.solidprinciples.dependencyInversionPrinciple.Keyboard {
+ public class BluetoothKeyboard implements Keyboard {
  private final String connectionType;
  private final String company;
  private final String modelVersion;

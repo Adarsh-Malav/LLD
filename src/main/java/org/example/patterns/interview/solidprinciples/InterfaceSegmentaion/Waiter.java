@@ -1,4 +1,4 @@
-package org.example.patterns.solidprinciples.InterfaceSegmentaion;
+package org.example.patterns.interview.solidprinciples.InterfaceSegmentaion;
 
 
 // BAD: This class violates ISP(clients shouldn't depend on unused interfaces)

@@ -1,4 +1,4 @@
-package org.example.patterns.solidprinciples.singleResponsiblity;
+package org.example.patterns.interview.solidprinciples.singleResponsiblity;
 
     public class Marker1 {
          String name;
