@@ -1,4 +1,4 @@
-package org.example.patterns.CompositeDesigneFileSystem.solution2withcompositedesigne;
+package org.example.patterns.structural.CompositeDesign.solution2withcompositedesigne;
 
 public class Expression implements ArithmeticExpression {
 
@@ -12,9 +12,11 @@ public class Expression implements ArithmeticExpression {
 
 
     public Expression(ArithmeticExpression leftPart,
-                      ArithmeticExpression rightPart, OperationType operation) {
+                      ArithmeticExpression rightPart,
+                      OperationType operation) {
+
          this.leftExpression = leftPart;
-        this.rightExpression = rightPart;
+         this.rightExpression = rightPart;
          this.operation = operation;
 
     }
@@ -27,17 +29,17 @@ public class Expression implements ArithmeticExpression {
 
             case OperationType.ADD:
                  value = leftExpression.evaluate() +
-                    rightExpression.evaluate();
+                         rightExpression.evaluate();
                  break;
 
             case OperationType.SUBTRACT:
                  value = leftExpression.evaluate()-
-                rightExpression.evaluate();
+                         rightExpression.evaluate();
                break;
 
             case OperationType.DIVIDE:
               value = leftExpression.evaluate() /
-                    rightExpression.evaluate();
+                      rightExpression.evaluate();
                break;
 
             case OperationType.MULTIPLY:

@@ -1,7 +1,7 @@
 package org.example.patterns.solidprinciples.dependencyInversionPrinciple;
 
 // Low-level module - concrete implementation
- public class WiredMouse implements Mouse {
+ public class WiredMouse implements org.example.patterns.solidprinciples.dependencyInversionPrinciple.Mouse {
  private final String connectionType;
  private final String company;
  private final String modelVersion;

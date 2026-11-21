@@ -1,9 +1,9 @@
-package org.example.patterns.CompositeDesigneFileSystem.problemStatement;
+package org.example.patterns.structural.CompositeDesign.problemStatement;
 
 
     public class File {
 
-            String fileName;
+             String fileName;
 
              public File(String name) {
                 this.fileName = name;

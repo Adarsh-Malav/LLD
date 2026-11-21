@@ -11,6 +11,8 @@ creational
 Structural
 1. decorator pattern
 2. proxy pattern
+3. Adapter pattern
+4. Composite pattern
 
 
 
@@ -20,3 +22,20 @@ Behavioral
 1. strategy pattern
 2. observer pattern
 3. chain of responsibility pattern
+
+
+
+
+Questions
+1. parking Lot
+2. Tic Tac Toe
+3. Elevator System
+4. Car Rental (Zoom Car)
+5. Snake and Ladder Game
+6. Book my Show
+7. HashMap implementation
+8. System design concurrency control
+9. Design a vending machine
+10. Design a chess game
+11. Splitwise
+12. split wise debt algorithm

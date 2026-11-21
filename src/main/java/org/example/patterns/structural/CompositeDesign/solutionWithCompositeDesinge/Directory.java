@@ -1,4 +1,4 @@
-package org.example.patterns.CompositeDesigneFileSystem.solutionWithCompositeDesinge;
+package org.example.patterns.structural.CompositeDesign.solutionWithCompositeDesinge;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -21,7 +21,7 @@ public class Directory implements FileSystemComponent {
          }
 
          @Override
-        public void printContents() {
+         public void printContents() {
          System.out.println("Directory Name: " + directoryName);
                 for (FileSystemComponent child : children) {
                   child.printContents();

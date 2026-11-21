@@ -1,4 +1,4 @@
-package org.example.patterns.CompositeDesigneFileSystem.problemStatement;
+package org.example.patterns.structural.CompositeDesign.problemStatement;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -8,19 +8,19 @@ import java.util.List;
          List<Object> objectList;
 
             public Directory(String name) {
-            this.directoryName = name;
-            objectList = new ArrayList<>();
+                this.directoryName = name;
+                objectList = new ArrayList<>();
             }
 
-             public void add(Object object) {
+            public void add(Object object) {
                  objectList.add(object);
              }
-        public void remove(Object object) {
-            objectList.remove(object);
-        }
-        // Display full structure
-        // Breaks OCP - if we want to add a new file type, we need to
-        // modify this method to add another if/else condition
+            public void remove(Object object) {
+                objectList.remove(object);
+            }
+            // Display full structure
+            // Breaks OCP - if we want to add a new file type, we need to
+            // modify this method to add another if/else condition
             public void printContents() {
                  System.out.println("Directory Name: " + directoryName);
                  for (Object obj: objectList) {

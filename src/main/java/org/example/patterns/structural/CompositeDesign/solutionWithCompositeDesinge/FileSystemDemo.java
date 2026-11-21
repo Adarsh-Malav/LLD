@@ -1,4 +1,4 @@
-package org.example.patterns.CompositeDesigneFileSystem.solutionWithCompositeDesinge;
+package org.example.patterns.structural.CompositeDesign.solutionWithCompositeDesinge;
 
 public class FileSystemDemo {
  public static void main(String[] args) {

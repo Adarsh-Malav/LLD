@@ -1,4 +1,4 @@
-package org.example.patterns.CompositeDesigneFileSystem.problemStatement;
+package org.example.patterns.structural.CompositeDesign.problemStatement;
 
 public class Client {
  public static void main(String[] args) {
@@ -11,8 +11,8 @@ public class Client {
          File dumbAndDumber = new File("DumbAndDumber");
          comedyMovieDirectory.add(dumbAndDumber);
          movieDirectory.add(comedyMovieDirectory);
-        comedyMovieDirectory.add(new File("Adarsh"));
-     movieDirectory.add(new Directory("Malav"));
+         comedyMovieDirectory.add(new File("Adarsh"));
+         movieDirectory.add(new Directory("Malav"));
 
          movieDirectory.printContents();
          }

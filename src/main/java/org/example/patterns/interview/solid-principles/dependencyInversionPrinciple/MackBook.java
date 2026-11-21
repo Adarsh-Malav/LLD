@@ -4,8 +4,8 @@ package org.example.patterns.solidprinciples.dependencyInversionPrinciple;
  // High-level module directly depending on low-level module
 public class MackBook {
 
-    private final WiredKeyboard keyboard;
-    private final WiredMouse mouse;
+    private final org.example.patterns.solidprinciples.dependencyInversionPrinciple.WiredKeyboard keyboard;
+    private final org.example.patterns.solidprinciples.dependencyInversionPrinciple.WiredMouse mouse;
 
 //    private final Keyboard keyboard;
 //    private final Mouse mouse;                                          //the above code is commented to show the correct implementation of DIP
@@ -15,15 +15,15 @@ public class MackBook {
 //         this.keyboard = keyboard; // Works with any kind of keyboar and mouse
 //         this.mouse = mouse;
 //    }
-    public MackBook(WiredKeyboard wiredKeyboard, WiredMouse wiredMouse)
+    public MackBook(org.example.patterns.solidprinciples.dependencyInversionPrinciple.WiredKeyboard wiredKeyboard, org.example.patterns.solidprinciples.dependencyInversionPrinciple.WiredMouse wiredMouse)
     {
         keyboard = wiredKeyboard; // Tight coupling
         mouse = wiredMouse; // Tight coupling
     }
-    public Mouse getMouse() {
+    public org.example.patterns.solidprinciples.dependencyInversionPrinciple.Mouse getMouse() {
         return mouse;
     }
-    public Keyboard getKeyboard() {
+    public org.example.patterns.solidprinciples.dependencyInversionPrinciple.Keyboard getKeyboard() {
         return keyboard;
     }
  }
@@ -33,14 +33,14 @@ public class MackBook {
      public static void main(String[] args) {
 
 // create keyboard and mouse objects
-         WiredKeyboard wiredKeyboard = new WiredKeyboard("USB", "Dell",
+         org.example.patterns.solidprinciples.dependencyInversionPrinciple.WiredKeyboard wiredKeyboard = new org.example.patterns.solidprinciples.dependencyInversionPrinciple.WiredKeyboard("USB", "Dell",
                  "F602", "Grey");
-         WiredMouse wiredMouse = new WiredMouse("USB", "Dell", "F602",
+         org.example.patterns.solidprinciples.dependencyInversionPrinciple.WiredMouse wiredMouse = new org.example.patterns.solidprinciples.dependencyInversionPrinciple.WiredMouse("USB", "Dell", "F602",
                  "Grey");
-         BluetoothKeyboard bluetoothKeyboard = new
-                 BluetoothKeyboard("Bluetooth", "Logitech", "G102", "Black");
-         BluetoothMouse bluetoothMouse = new
-                 BluetoothMouse("Bluetooth", "Logitech", "G102", "Black");
+         org.example.patterns.solidprinciples.dependencyInversionPrinciple.BluetoothKeyboard bluetoothKeyboard = new
+                 org.example.patterns.solidprinciples.dependencyInversionPrinciple.BluetoothKeyboard("Bluetooth", "Logitech", "G102", "Black");
+         org.example.patterns.solidprinciples.dependencyInversionPrinciple.BluetoothMouse bluetoothMouse = new
+                 org.example.patterns.solidprinciples.dependencyInversionPrinciple.BluetoothMouse("Bluetooth", "Logitech", "G102", "Black");
 // create macbook
          MackBook macBookWithWiredParts = new MackBook(wiredKeyboard,
                  wiredMouse);

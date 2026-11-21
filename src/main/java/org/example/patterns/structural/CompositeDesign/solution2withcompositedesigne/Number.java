@@ -1,4 +1,4 @@
-package org.example.patterns.CompositeDesigneFileSystem.solution2withcompositedesigne;
+package org.example.patterns.structural.CompositeDesign.solution2withcompositedesigne;
 
 public class Number implements ArithmeticExpression {
  int value;

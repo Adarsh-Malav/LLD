@@ -3,7 +3,7 @@ package org.example.patterns.solidprinciples.dependencyInversionPrinciple;
 
  // Low-level module - concrete implementation
 
-public class BluetoothMouse implements Mouse {
+public class BluetoothMouse implements org.example.patterns.solidprinciples.dependencyInversionPrinciple.Mouse {
  private final String connectionType;
  private final String company;
  private final String modelVersion;

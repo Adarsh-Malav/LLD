@@ -1,4 +1,4 @@
-package org.example.patterns.CompositeDesigneFileSystem.solutionWithCompositeDesinge;
+package org.example.patterns.structural.CompositeDesign.solutionWithCompositeDesinge;
 
 // Step 2: Leaf - File
  public class File implements FileSystemComponent {
