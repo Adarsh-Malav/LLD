@@ -2,6 +2,8 @@ creational
 1. factory pattern
 2. abstract factory pattern
 3. singleton pattern
+4. builder pattern
+5. prototype pattern
 
 
 
@@ -13,6 +15,8 @@ Structural
 2. proxy pattern
 3. Adapter pattern
 4. Composite pattern
+5. Facade pattern
+6. bridge pattern
 
 
 
